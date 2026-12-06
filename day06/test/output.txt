@@ -1,0 +1,4 @@
+Output 1 :
+6
+Output 2 :
+12,22
