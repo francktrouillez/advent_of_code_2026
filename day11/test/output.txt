@@ -1,0 +1,4 @@
+Output 1 :
+3545
+Output 2 :
+40
